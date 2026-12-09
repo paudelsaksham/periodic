@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Periodic Table
+Comment=A beautiful periodic table of the elements
+Exec=periodic %f
+Icon=periodic
+Terminal=false
+Categories=Utility;Science;
+StartupWMClass=periodic
